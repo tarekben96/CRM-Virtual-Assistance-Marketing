@@ -1,0 +1,338 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emma Smith — CRM • Virtual Assistant • Marketing</title>
+  <meta name="description" content="Emma Smith — CRM Specialist, Virtual Assistant, and Marketing generalist helping startups and small businesses set up pipelines, automate workflows, and delight customers." />
+  <meta name="theme-color" content="#5b6cff" />
+  <meta property="og:title" content="Emma Smith — CRM • Virtual Assistant • Marketing" />
+  <meta property="og:description" content="CRM Specialist, Virtual Assistant, and Marketing generalist helping startups and small businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta property="og:url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0c10;           /* page background */
+      --card: #12131a;         /* card background */
+      --muted:#a9afc3;         /* secondary text */
+      --text:#e8ebf7;          /* main text */
+      --brand:#5b6cff;         /* primary color */
+      --brand-2:#8e61ff;       /* gradient color */
+      --accent:#00e0b8;        /* accent color */
+      --border: #242633;       /* subtle borders */
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+      --radius-sm: 12px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth;background:radial-gradient(90vw 90vh at 10% 10%, #121321 0%, #0b0c10 60%);} 
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);line-height:1.6}/* Layout */
+.container{max-width:1100px;margin-inline:auto;padding:24px}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg, rgba(11,12,16,.9), rgba(11,12,16,.6));backdrop-filter: blur(8px);border-bottom:1px solid var(--border)}
+nav{display:flex;gap:14px;align-items:center;justify-content:space-between}
+nav .brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--text);font-weight:700;letter-spacing:.4px}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:10px 14px;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.02)}
+.pill svg{opacity:.8}
+.navlinks a{color:var(--muted);text-decoration:none;padding:10px 12px;border-radius:10px}
+.navlinks a:hover{color:var(--text);background:rgba(255,255,255,.04)}
+
+/* Hero */
+.hero{padding-block:62px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero .title{font-size:48px;line-height:1.05;margin:10px 0 6px}
+.title .grad{background:linear-gradient(90deg, var(--brand), var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{color:var(--muted);font-weight:500}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.badge{font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-weight:600;background:#161828}
+.btn.primary{background:linear-gradient(90deg, var(--brand), var(--brand-2));border:none}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.02)}
+
+.avatar-card{padding:22px;display:grid;gap:18px}
+.avatar{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg, var(--brand), var(--accent));display:grid;place-items:center;font-size:48px;font-weight:800;color:#0b0c10;border:4px solid #0b0c10;box-shadow:0 12px 30px rgba(91,108,255,.35)}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.kv .mini{padding:14px;border:1px dashed var(--border);border-radius:14px}
+.kv .label{color:var(--muted);font-size:12px}
+.kv .value{font-weight:700}
+
+/* Sections */
+section{padding-block:40px}
+h2{font-size:26px;margin:0 0 14px}
+.section-desc{color:var(--muted);margin:0 0 22px}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards .card{padding:20px}
+.cards .card h3{margin:6px 0 8px}
+.list{display:grid;gap:10px}
+.list li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+.list li svg{flex:0 0 auto;margin-top:2px}
+
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills .chip{padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:#121421}
+
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--border);background:linear-gradient(135deg,#1a1d2b,#10121a);padding:16px}
+.shot .tag{font-size:12px;color:var(--muted)}
+.shot h4{margin:8px 0 6px}
+
+.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote{padding:20px;border-radius:16px;border:1px solid var(--border);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01))}
+.quote p{margin:0}
+.quote .who{margin-top:10px;color:var(--muted);font-size:14px}
+
+.contact{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.contact .card{padding:18px}
+.contact form{display:grid;gap:10px}
+input, textarea{background:#11131b;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px;font:inherit}
+textarea{min-height:120px}
+.note{font-size:13px;color:var(--muted)}
+
+footer{padding:24px;border-top:1px solid var(--border);color:var(--muted);text-align:center}
+
+/* Responsive */
+@media (max-width: 980px){
+  .grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .portfolio{grid-template-columns:1fr 1fr}
+  .testimonials{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width: 640px){
+  .hero .title{font-size:36px}
+  .cards,.portfolio,.testimonials{grid-template-columns:1fr}
+}
+
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emma Smith",
+    "jobTitle": "CRM Specialist / Virtual Assistant / Marketing",
+    "email": "mailto:hello@yourdomain.com",
+    "url": "",
+    "sameAs": ["", ""],
+    "knowsAbout": ["CRM", "HubSpot", "Salesforce", "Marketing Automation", "Virtual Assistance", "Email Marketing"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <a class="brand" href="#top" title="Emma Smith">
+          <span class="pill" aria-hidden="true">
+            <!-- spark icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l2.2 5.5L20 9l-5.2 1.5L12 16l-2.8-5.5L4 9l5.8-1.5L12 2z" stroke="currentColor"/></svg>
+            <strong>Emma Smith</strong>
+          </span>
+        </a>
+        <div class="navlinks" role="navigation">
+          <a href="#services">Services</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Work</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="grid">
+        <div>
+          <span class="badge" aria-label="Availability">✅ Open to work</span>
+          <h1 class="title">CRM • Virtual Assistant • <span class="grad">Marketing</span></h1>
+          <p class="subtitle">I help startups and small businesses build clean CRM pipelines, automate workflows, and keep customers delighted — without extra busywork.</p>
+          <div class="badges" aria-label="Quick facts">
+            <span class="badge">HubSpot • Salesforce • Zoho</span>
+            <span class="badge">Automation • Zapier • Make</span>
+            <span class="badge">Email Marketing • Copy</span>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="https://www.upwork.com/ab/profiles/" target="_blank" rel="noopener" aria-label="Hire on Upwork">
+              <!-- up arrow icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12l5-5 5 5" stroke="#fff" stroke-width="2"/><path d="M10 7v10" stroke="#fff" stroke-width="2"/></svg>
+              Hire me on Upwork
+            </a>
+            <a class="btn" href="mailto:hello@yourdomain.com" aria-label="Send email">
+              <!-- mail icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16v12H4z" stroke="currentColor"/><path d="M4 7l8 6 8-6" stroke="currentColor"/></svg>
+              hello@yourdomain.com
+            </a>
+          </div>
+        </div><aside class="card avatar-card" aria-label="Profile quick view">
+      <div class="avatar" aria-hidden="true">E</div>
+      <div class="kv">
+        <div class="mini">
+          <div class="label">Experience</div>
+          <div class="value">4+ yrs</div>
+        </div>
+        <div class="mini">
+          <div class="label">Timezone</div>
+          <div class="value">UTC+1</div>
+        </div>
+        <div class="mini">
+          <div class="label">Response</div>
+          <div class="value">< 2 hrs</div>
+        </div>
+        <div class="mini">
+          <div class="label">Languages</div>
+          <div class="value">EN / AR</div>
+        </div>
+      </div>
+      <div class="note">Need a polished CRM, inbox zero, or a marketing assistant who cares? I’ve got you.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <p class="section-desc">Clear deliverables with fast turnaround. Pick one or bundle a monthly retainer.</p>
+  <div class="cards">
+    <article class="card" aria-label="CRM setup">
+      <h3>CRM Setup & Cleanup</h3>
+      <ul class="list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Pipeline design, stages, fields</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Data import & deduplication</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Dashboards & reports</li>
+      </ul>
+    </article>
+    <article class="card" aria-label="Automation">
+      <h3>Automation & Integrations</h3>
+      <ul class="list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Zapier / Make scenarios</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Email & calendar sync</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Playbooks & SLAs</li>
+      </ul>
+    </article>
+    <article class="card" aria-label="Virtual assistance">
+      <h3>Virtual Assistance</h3>
+      <ul class="list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Inbox & calendar management</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Lead research & outreach</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="var(--accent)" stroke-width="2"/></svg>Docs, SOPs & reporting</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills & Tools</h2>
+  <div class="skills">
+    <span class="chip">HubSpot CRM</span>
+    <span class="chip">Salesforce</span>
+    <span class="chip">Zoho CRM</span>
+    <span class="chip">Pipedrive</span>
+    <span class="chip">Zapier / Make</span>
+    <span class="chip">Notion • Airtable</span>
+    <span class="chip">Email Marketing</span>
+    <span class="chip">Copywriting</span>
+    <span class="chip">Google Workspace</span>
+    <span class="chip">Excel / Sheets</span>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <h2>Selected Work</h2>
+  <p class="section-desc">A few representative, anonymized snapshots. Replace with your own links or images.</p>
+  <div class="portfolio">
+    <div class="shot">
+      <div class="tag">CRM Dashboard</div>
+      <h4>HubSpot Sales Dashboard for SaaS</h4>
+      <p>Deals by stage, MRR, win rate, and cohort views. Reduced manual reporting by 80%.</p>
+    </div>
+    <div class="shot">
+      <div class="tag">Automation</div>
+      <h4>Lead Routing via Zapier</h4>
+      <p>Auto-assigns leads by territory and SLA; sends alerts to Slack. Cut first-response time to 12m.</p>
+    </div>
+    <div class="shot">
+      <div class="tag">Ops</div>
+      <h4>Inbox Zero Playbook</h4>
+      <p>Rules, templates, and triage system that brought CEO inbox from 5k → 0 in two weeks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <h2>Client Reviews</h2>
+  <div class="testimonials">
+    <blockquote class="quote">
+      <p>“Emma set up our HubSpot from scratch and trained the team. We finally trust our data.”</p>
+      <div class="who">— Laura M., SaaS Founder</div>
+    </blockquote>
+    <blockquote class="quote">
+      <p>“Fast, proactive, and detail‑oriented. Automations saved us at least 10 hrs per week.”</p>
+      <div class="who">— Daniel P., Agency Owner</div>
+    </blockquote>
+    <blockquote class="quote">
+      <p>“Fantastic virtual assistant. Clear communication and on top of everything.”</p>
+      <div class="who">— Aisha R., Startup COO</div>
+    </blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div class="card">
+      <form action="mailto:hello@yourdomain.com" method="post" enctype="text/plain" aria-label="Contact form">
+        <label>
+          <span>Name</span>
+          <input name="name" type="text" placeholder="Your name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input name="email" type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" placeholder="How can I help?" required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send</button>
+        <div class="note">Prefer Upwork? <a href="https://www.upwork.com/ab/profiles/" target="_blank" rel="noopener">Contact me there</a>.</div>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Quick Links</h3>
+      <ul class="list">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6" stroke="var(--accent)"/></svg><a href="#services">Services</a></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6" stroke="var(--accent)"/></svg><a href="#skills">Skills</a></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6" stroke="var(--accent)"/></svg><a href="#work">Work</a></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6" stroke="var(--accent)"/></svg><a href="#testimonials">Reviews</a></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6" stroke="var(--accent)"/></svg><a href="https://www.upwork.com/ab/profiles/" target="_blank" rel="noopener">Upwork profile</a></li>
+      </ul>
+      <div class="kv" style="margin-top:12px">
+        <div class="mini">
+          <div class="label">Email</div>
+          <div class="value">hello@yourdomain.com</div>
+        </div>
+        <div class="mini">
+          <div class="label">Location</div>
+          <div class="value">Remote • UTC+1</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    © <span id="year"></span> Emma Smith — Available for CRM, Virtual Assistance & Marketing.
+  </footer>  <script>
+    /* set year */
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
